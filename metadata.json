@@ -1,0 +1,6 @@
+{
+  "name": "2-Minute Sleep AI",
+  "description": "An interactive, beautiful sleep helper designed to help you fall asleep or relax deeply in 2 to 4 minutes using guided breathing, Web Audio ambient generators, and customized Gemini sleep journeys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
